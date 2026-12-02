@@ -5,3 +5,7 @@ import { sum } from "../src/sum.js";
 test("adds two numbers", () => {
   assert.equal(sum(2, 3), 5);
 });
+
+test("adds negative numbers", () => {
+  assert.equal(sum(-2, -3), -5);
+});
