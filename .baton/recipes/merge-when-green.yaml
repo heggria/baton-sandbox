@@ -1,0 +1,6 @@
+name: merge-when-green
+on: [fact.pr.checks-passed]
+when: { matter: open, gate: merge }
+do: forge.merge
+limit: 3/day
+mode: live

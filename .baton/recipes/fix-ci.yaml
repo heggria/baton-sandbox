@@ -1,0 +1,7 @@
+name: fix-ci
+on: [fact.pr.checks-failed]
+when: { matter: open }
+run: coder
+brief: This pull request's CI failed. Check out its branch, read the failing check, fix the code on that branch, run npm test, and push to the same branch. Do not weaken the tests.
+limit: 3/day
+mode: live
