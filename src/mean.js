@@ -1,5 +1,8 @@
 import { sum } from "./sum.js";
 
 export function mean(values) {
-  return values.reduce(sum) / values.length;
+  if (values.length === 0) {
+    return 0;
+  }
+  return values.reduce(sum, 0) / values.length;
 }
