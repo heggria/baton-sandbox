@@ -5,3 +5,7 @@ import { sum } from "../src/sum.js";
 test("adds two numbers", () => {
   assert.equal(sum(2, 3), 5);
 });
+
+test("adds decimals", () => {
+  assert.equal(sum(0.5, 0.25), 0.75);
+});
